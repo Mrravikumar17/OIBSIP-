@@ -1,0 +1,60 @@
+body {
+    background-color: #5c8abd; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.calculator {
+    background-color: #e3f2fd;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    width: 350px;
+}
+
+.display {
+    text-align: right;
+    padding: 20px;
+    background: #f0f7ff;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    min-height: 80px;
+}
+
+#equation { text-align: left;color: #78909c; font-size: 1.1rem; }
+#output { overflow-wrap:break-word ;  color: #263238; font-size: 2.5rem; font-weight: bold; margin-top: 5px; }
+
+
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+button {
+    border: 1px solid rgb(4, 96, 136);
+    padding: 15px 5px;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 2s 500ms;
+}
+
+.num { background: #fff; color: #263238; }
+.op { background: #bbdefb; color: #5c8abd; }
+.special { background: #b3e5fc; color: #5c8abd; }
+
+.enter {
+    grid-column: span 2;
+    background: #5c8abd;
+    color: white;
+}
+
+button:hover { filter: brightness(0.9); }
